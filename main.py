@@ -1,6 +1,4 @@
-from project.services.video_downloader import VideoDownloader
-
-
+from .services.video_downloader import VideoDownloader
 class Main:
   def __init__(self):
     self.test()

@@ -70,7 +70,7 @@ class VideoDownloader:
         Builds yt_dlp configuration options
         """
         return {
-            "outtmpl": os.path.join(self.output_dir, "%(title)s.%(ext)s"),
+            "outtmpl": os.path.join(self.output_dir, "%(id)s.%(ext)s"),
             "format": "bestvideo+bestaudio/best",
             "quiet": self.quiet,
             "no_warnings": self.quiet,
